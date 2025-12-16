@@ -1,0 +1,375 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #13141C;
+    color: #ffffff;
+    padding-top: 60px;
+}
+
+
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.custom-navbar {
+    background: linear-gradient(90deg, #0f1224 0%, #161a34 50%, #0f1224 100%);
+    border-bottom: 1px solid rgba(135, 206, 235, 0.15);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: box-shadow 300ms ease;
+}
+
+.custom-navbar.navbar-scrolled {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.custom-navbar .navbar-brand {
+    color: #f4f7fb !important;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    transition: color 200ms ease;
+}
+
+.custom-navbar .navbar-brand:hover {
+    color: #87CEEB !important;
+}
+
+.custom-navbar .nav-link {
+    color: #cfd7e6 !important;
+    font-weight: 600;
+    transition: color 200ms ease, text-shadow 200ms ease;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #87CEEB !important;
+    text-shadow: 0 0 8px rgba(135, 206, 235, 0.4);
+}
+
+section{
+    padding: 2rem;
+}
+.yo{ 
+    border-radius: 0;
+    border: 5px solid #545454;
+    box-shadow: 0 0 10px rgba(255,255,255,0.5);
+    margin-top: 1rem;
+    max-width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transition: transform 0.3s ease;
+}
+
+.yo2 {
+    border: radius 1px;
+    margin: 1.5rem auto;
+    max-width: 320px;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
+
+
+.yo2:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+}
+
+
+.yo2::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(circle, rgba(255,255,255,0) 70%, rgba(255,255,255,0.9) 100%);
+    pointer-events: none;
+}
+
+
+.yo2::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(8px);
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+.aptitudes-section {
+    background-color: #232742;
+}
+
+.aptitudes-section .container {
+    min-height: 220px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+.apt-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5rem 0;
+    text-align: center;
+}
+.apt-list li {
+    margin: 6px 0;
+}
+
+
+.social-buttons{
+    display: flex;
+    gap: 5rem;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+.social-btn{
+    padding: 1rem 1.3rem;
+    border-radius: 12px;
+    color: #fff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: transform 150ms ease, filter 150ms ease, box-shadow 150ms ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.social-btn.whatsapp{ background: #25D366; }
+.social-btn.instagram{ background: linear-gradient(45deg,#f58529,#dd2a7b,#8134af); }
+.social-btn.tiktok{ background: #000000; }
+.social-btn:hover{ filter: brightness(0.9); transform: translateY(-4px) scale(1.08); box-shadow: 0 6px 20px rgba(0,0,0,0.3); }
+
+/* Estilos para mejorar las tarjetas de 'Mis Proyectos' */
+#mis-proyectos .card{
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    transition: transform 250ms ease, box-shadow 250ms ease;
+    border: 1px solid rgba(255,255,255,0.04);
+}
+
+#mis-proyectos .card-img-top{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+#mis-proyectos .card-body{
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    color: #e9eef6;
+    background: transparent;
+}
+
+#mis-proyectos .card-title{
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+#mis-proyectos .card-text{
+    color: #d0d7e0;
+    font-size: 0.95rem;
+}
+
+#mis-proyectos .card .btn{
+    border-radius: 8px;
+}
+
+#mis-proyectos .card:hover{
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 18px 36px rgba(0,0,0,0.5);
+}
+
+@media (max-width: 576px){
+    #mis-proyectos .card-img-top{ height: 140px; }
+}
+
+/* pequeño ajuste de espacio entre tarjetas */
+.row > .col-md-6.col-lg-3{ padding-left: 0.5rem; padding-right: 0.5rem; }
+
+/* Sección Lugar de estudio */
+#lugar-estudio {
+    background: linear-gradient(180deg,#0f1224 0%, rgba(16,18,36,0.9) 100%);
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    border-top: 1px solid rgba(255,255,255,0.02);
+}
+
+#lugar-estudio .card{
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+    border: 1px solid rgba(135,206,235,0.15);
+    background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.005));
+    transition: transform 250ms ease, box-shadow 250ms ease;
+}
+
+#lugar-estudio .card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 18px 60px rgba(0,0,0,0.75);
+}
+
+#lugar-estudio .card-body{
+    padding: 3.5rem;
+    min-height: 320px;
+}
+
+#lugar-estudio .lugar-title{
+    font-size: 2rem;
+    font-weight: 900;
+    color: #f4f7fb;
+    margin-bottom: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+#lugar-estudio .lugar-address{
+    color: #87CEEB;
+    font-size: 1rem;
+    margin: 0;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+#lugar-estudio .card-title{
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #f4f7fb;
+}
+
+#lugar-estudio .card-text{
+    color: #cfd7e6;
+}
+
+/* Mejorar iframe del mapa: que ocupe todo el card y tenga borde suave */
+#lugar-estudio iframe{
+    border-radius: 12px;
+    border: 0;
+    min-height: 320px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.02);
+}
+
+@media (max-width: 768px){
+    #lugar-estudio iframe{ min-height: 250px; }
+    #lugar-estudio .card-body{ min-height: 250px; padding: 2.5rem; }
+    #lugar-estudio .lugar-title{ font-size: 1.6rem; }
+}
+
+@media (max-width: 576px){
+    #lugar-estudio .card-body{ min-height: 220px; padding: 2rem; }
+    #lugar-estudio .lugar-title{ font-size: 1.4rem; }
+    #lugar-estudio .lugar-address{ font-size: 0.9rem; }
+}
+
+/* Tarjetas de proyectos mejoradas */
+#mis-proyectos .project-card {
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    border: 1px solid rgba(255,255,255,0.04);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: transform 250ms ease, box-shadow 250ms ease;
+}
+
+#mis-proyectos .project-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.55);
+}
+
+#mis-proyectos .project-icon {
+    width: 100%;
+    height: 140px;
+    background: linear-gradient(135deg, #6BB6D6 0%, #87CEEB 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    color: #041022;
+    font-weight: bold;
+    transition: transform 300ms ease;
+}
+
+#mis-proyectos .project-card:hover .project-icon {
+    transform: scale(1.1);
+}
+
+#mis-proyectos .project-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 1.5rem 1.2rem;
+    gap: 0.8rem;
+}
+
+#mis-proyectos .project-title {
+    color: #f4f7fb;
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+#mis-proyectos .project-desc {
+    color: #cfd7e6;
+    font-size: 0.9rem;
+    margin: 0;
+    flex-grow: 1;
+    line-height: 1.5;
+}
+
+#mis-proyectos .project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.8rem 1.2rem;
+    background: linear-gradient(90deg, #6BB6D6 0%, #87CEEB 100%);
+    color: #041022;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(6,18,30,0.4);
+    border: 0;
+    transition: transform 150ms ease, box-shadow 150ms ease, filter 150ms ease;
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+#mis-proyectos .project-link i {
+    font-size: 1rem;
+}
+
+#mis-proyectos .project-link:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.02);
+    box-shadow: 0 14px 35px rgba(6,18,30,0.55);
+}
+
+@media (max-width: 576px){
+    #mis-proyectos .project-icon{ height: 120px; font-size: 3rem; }
+    #mis-proyectos .project-content{ padding: 1.2rem 1rem; }
+}
